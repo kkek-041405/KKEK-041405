@@ -4,7 +4,7 @@
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>KKEK — Resume | Konatham Komal Eshwara Kumar</title>
-    <meta name="description" content="Resume of Konatham Komal Eshwara Kumar — Full-Stack Developer & Android Engineer."/>
+    <meta name="description" content="Resume of Konatham Komal Eshwara Kumar — Software Engineer & Full-Stack Systems Developer."/>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet"/>
     <style>
         /* ── Reset ── */
@@ -480,7 +480,7 @@
     <!-- Header -->
     <div class="resume-header">
         <div class="resume-name">Konatham Komal <span>Eshwara Kumar</span></div>
-        <div class="resume-title">Full-Stack Developer · Android Engineer</div>
+        <div class="resume-title">Software Engineer · Full-Stack & Distributed Systems</div>
         <div class="contact-row">
             <a class="contact-pill" href="tel:+917671945929">+91 7671945929</a>
             <a class="contact-pill" href="mailto:komaleshwarakumarkonatham@gmail.com">komaleshwarakumarkonatham@gmail.com</a>
@@ -494,7 +494,7 @@
     <div class="section">
         <div class="section-label">Summary</div>
         <p class="summary-text">
-            CS grad from VVIT with <strong>hands-on experience shipping production code at Ziegler Aerospace</strong> — fixing real performance problems, building full-stack modules, and working across 4 live repositories over 3 months. Strong foundation in Java and DSA (TCS CodeVita Global Rank 2,947). I build Android apps in Kotlin and care about writing code that actually holds up.
+            Computer Science graduate and Software Engineer with <strong>hands-on enterprise experience at Ziegler Aerospace</strong> developing high-throughput backend pipelines across core production microservices with 48+ reviewed and merged production PRs. Recipient of the Rising Star Intern Award. Strong foundations in Java, Data Structures & Algorithms (TCS CodeVita Global Rank 2,947, Top 0.6% worldwide), scalable backend APIs (Spring Boot, Node.js), and modern web architectures (React, Next.js, TypeScript).
         </p>
     </div>
 
@@ -516,14 +516,14 @@
                 <span class="stat-chip">99% fewer DB calls</span>
                 <span class="stat-chip">85% latency cut</span>
                 <span class="stat-chip s">48+ PRs merged</span>
-                <span class="stat-chip s">4 prod repos</span>
+                <span class="stat-chip s">15% duplicates cleaned</span>
             </div>
             <ul class="exp-bullets">
-                <li>Built vendor, inventory, and purchase order modules from scratch — React/TypeScript frontend, Node.js/Express/MongoDB backend. <strong>Shipped 8+ new API endpoints</strong> that went straight into production.</li>
-                <li>Found the Upload Service was making ~2,000 individual DB queries per file. Rewrote it to batch them — <strong>down to ~20 queries for the same 1,000-row upload</strong>. Timeouts stopped happening.</li>
-                <li>The main dashboard was taking 8 seconds to load. Dug into the MongoDB aggregation pipeline, moved filters earlier, projected only what we needed. <strong>Got it down to 1.2s.</strong> Colleagues noticed without being told.</li>
-                <li>The database had hundreds of duplicate buyer records because Excel imports were freeform — "Boeing", "BOEING", "Boeing Ltd" all meant the same company. Wrote a matching algorithm using email domains. <strong>Cleaned up ~15% of duplicate entries.</strong></li>
-                <li>Added security headers to the Express server (X-Frame-Options, CSP, XSS protection), set up <strong>single-session enforcement</strong> in production, and debounced heavy search inputs that were firing on every keystroke.</li>
+                <li>Engineered full-stack vendor, inventory, and purchase order modules across core platform microservices, shipping <strong>48+ reviewed and merged production PRs</strong> using TypeScript, React, Node.js, Express, and AWS S3.</li>
+                <li>Optimized bulk Excel ingestion microservice by implementing chunked batch processing, reducing database round-trips from <strong>~2,000 to ~20 per batch (99% reduction)</strong> and resolving procurement timeout failures.</li>
+                <li>Accelerated dashboard query performance by <strong>85% (from ~8.0s to ~1.2s)</strong> through indexed MongoDB aggregation pipelines and projection-before-grouping across large-scale buyer and RFQ datasets.</li>
+                <li>Implemented automated data deduplication algorithms for multi-source supplier spreadsheets using domain-matching logic, eliminating <strong>~15% duplicate buyer records</strong> and preventing part-number collisions.</li>
+                <li>Integrated React Query caching, API debouncing for heavy search inputs, Express security headers (X-Frame-Options, CSP), and single-session enforcement, earning the <strong>Rising Star Intern Award</strong> for engineering ownership and code quality.</li>
             </ul>
         </div>
     </div>
@@ -535,36 +535,35 @@
         <div class="proj-block">
             <div class="proj-header">
                 <div class="proj-name">Distributed Notification Engine &nbsp;<a href="https://github.com/kkek-041405/notification-engine" target="_blank" style="color:var(--primary); font-size:11px; text-decoration:underline;">[GitHub ↗]</a></div>
-                <div class="proj-stack">Java 25 · Spring Boot 4 · Redis Streams · Redis Lua · Docker</div>
+                <div class="proj-stack">Java 21 · Spring Boot 3.4 · Redis Streams · Redis Lua · Docker · k6</div>
             </div>
             <ul class="proj-bullets">
-                <li>Architected an event-driven distributed notification pipeline sustaining <strong>3,000+ RPS</strong> with sub-5ms p99 ingestion latency by decoupling ingestion from external provider dispatch.</li>
-                <li>Engineered atomic sliding-window rate limiting via Redis Lua scripts (EVALSHA) in O(1) sorted-set operations, eliminating distributed TOCTOU race conditions across horizontal clusters.</li>
-                <li>Implemented two-phase distributed idempotency locks (SETNX with 30s lease + 24h terminal cache) and resilient stream consumer groups with Pending Entries List (PEL) tracking, full-jitter exponential backoff, and DLQ routing.</li>
+                <li>Architected an event-driven distributed notification pipeline sustaining <strong>2,000+ RPS burst traffic</strong> with sub-5ms ingestion latency (202 Accepted) using Spring Boot and Redis Streams (XADD).</li>
+                <li>Engineered atomic sliding-window rate limiting via Redis Lua scripts (ZSET) in O(1) sorted-set operations, eliminating distributed TOCTOU race conditions across horizontal clusters.</li>
+                <li>Implemented two-phase distributed idempotency locks (SETNX with TTL) and resilient stream consumer groups with Pending Entries List (PEL) tracking, full-jitter exponential backoff, and DLQ routing.</li>
             </ul>
         </div>
 
         <div class="proj-block">
             <div class="proj-header">
-                <div class="proj-name">Real-Time Multiplayer Chess &nbsp;<a href="https://play.google.com/store/apps/details?id=com.KKEK.chess" target="_blank" style="color:var(--secondary); font-size:11px; text-decoration:underline;">[Play Store ↗]</a></div>
-                <div class="proj-stack">Kotlin · Jetpack Compose · Firebase · WebSockets</div>
+                <div class="proj-name">InnovaHack — Hackathon Management Platform &nbsp;<a href="https://kkek.dev" target="_blank" style="color:var(--secondary); font-size:11px; text-decoration:underline;">[Live Platform ↗]</a></div>
+                <div class="proj-stack">Next.js · TypeScript · Tailwind · Firebase</div>
             </div>
             <ul class="proj-bullets">
-                <li>A fully playable multiplayer chess game on the Play Store — <strong>50+ downloads</strong>, real-time moves, online matchmaking, and local pass-and-play. Built this mostly to see if I could.</li>
-                <li>Firebase handles auth, matchmaking, and concurrent game state. Move legality is validated entirely client-side with deterministic logic before syncing.</li>
-                <li>Built with Jetpack Compose — reactive UI that tracks turn state, enforces rules, and updates the board without any manual view manipulation.</li>
+                <li>Architected and deployed the official registration portal for a 24-hour national hackathon, reliably serving <strong>1,000+ participant registrations</strong> with zero downtime during peak traffic.</li>
+                <li>Engineered dynamic team-formation workflows with unique invite codes, automated confirmation pipelines, and transactional database constraints in Firebase to prevent duplicate registrations.</li>
+                <li>Built a role-protected Admin Dashboard to monitor live registration analytics, track team rosters, and manage candidate shortlisting from 1,000+ applicants down to <strong>300+ finalists (50+ competing teams)</strong>.</li>
             </ul>
         </div>
 
         <div class="proj-block">
             <div class="proj-header">
-                <div class="proj-name">InnovaHack — Registration & Management Platform</div>
-                <div class="proj-stack">Next.js · TypeScript · Firebase · Tailwind CSS</div>
+                <div class="proj-name">Personal Cloud Storage Platform &nbsp;<a href="https://kkek.dev" target="_blank" style="color:var(--primary); font-size:11px; text-decoration:underline;">[Live App ↗]</a></div>
+                <div class="proj-stack">Java · Full-Stack · Convex · Cloud Storage Architecture</div>
             </div>
             <ul class="proj-bullets">
-                <li>Registration platform for a 24-hour inter-college hackathon. Handled <strong>1,000+ signups</strong> with zero downtime during peak traffic.</li>
-                <li>Team formation via unique invite codes, automated confirmation emails, and real-time roster validation to block duplicate entries.</li>
-                <li>Admin dashboard to track live registrations, manage shortlisting from 1,000+ applicants down to <strong>300+ finalists across 50+ teams</strong>.</li>
+                <li>Architected and deployed an independent, zero-subscription personal file storage and asset management system built on Convex.</li>
+                <li>Implemented client-side authentication, high-speed file chunk streaming, and secure cross-device access without third-party vendor storage limits.</li>
             </ul>
         </div>
     </div>
@@ -576,62 +575,67 @@
             <div class="skill-group">
                 <div class="skill-category">Languages</div>
                 <div class="skill-tags">
-                    <span class="tag p">Java</span>
-                    <span class="tag p">Kotlin</span>
+                    <span class="tag p">Java (21 LTS)</span>
                     <span class="tag s">TypeScript</span>
-                    <span class="tag s">JavaScript</span>
+                    <span class="tag s">JavaScript (ES6+)</span>
                     <span class="tag">Python</span>
                     <span class="tag">SQL</span>
+                    <span class="tag">C++</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Web & Cloud</div>
+                <div class="skill-category">Backend & Cloud</div>
                 <div class="skill-tags">
-                    <span class="tag p">Spring Boot</span>
-                    <span class="tag s">React.js</span>
-                    <span class="tag s">Next.js</span>
+                    <span class="tag p">Spring Boot (3.4)</span>
                     <span class="tag s">Node.js</span>
                     <span class="tag s">Express.js</span>
-                    <span class="tag">Docker</span>
-                    <span class="tag">REST APIs</span>
+                    <span class="tag">RESTful APIs</span>
+                    <span class="tag">Redis (Streams, Lua)</span>
                     <span class="tag">AWS S3</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">Microservices</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Mobile</div>
+                <div class="skill-category">Frontend & Web</div>
                 <div class="skill-tags">
-                    <span class="tag p">Android SDK</span>
-                    <span class="tag p">Jetpack Compose</span>
-                    <span class="tag">Kotlin Coroutines</span>
+                    <span class="tag s">React.js</span>
+                    <span class="tag s">Next.js</span>
+                    <span class="tag s">TypeScript</span>
+                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag">React Query</span>
+                    <span class="tag">HTML5 / CSS3</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Databases</div>
+                <div class="skill-category">Databases & Caching</div>
                 <div class="skill-tags">
-                    <span class="tag p">Redis</span>
-                    <span class="tag">PostgreSQL</span>
-                    <span class="tag">MongoDB</span>
+                    <span class="tag p">PostgreSQL</span>
+                    <span class="tag">MongoDB (Aggregation Pipelines)</span>
+                    <span class="tag">Redis</span>
                     <span class="tag">Firebase</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">CS Fundamentals</div>
+                <div class="skill-category">Core CS & Theory</div>
                 <div class="skill-tags">
                     <span class="tag t">DSA</span>
                     <span class="tag t">OOP</span>
                     <span class="tag t">DBMS</span>
                     <span class="tag t">OS</span>
+                    <span class="tag">Distributed Systems</span>
                     <span class="tag">System Design</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Tools</div>
+                <div class="skill-category">Developer Tools & DevOps</div>
                 <div class="skill-tags">
                     <span class="tag">Git</span>
-                    <span class="tag">GitHub</span>
+                    <span class="tag">GitHub Actions (CI/CD)</span>
                     <span class="tag">Postman</span>
-                    <span class="tag">Android Studio</span>
                     <span class="tag">Linux</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">k6 Load Testing</span>
                 </div>
             </div>
         </div>
@@ -663,20 +667,20 @@
             <div class="edu-block">
                 <div class="edu-degree">Diploma in Computer Engineering</div>
                 <div class="edu-inst">M.B.T.S. Govt Polytechnic, Nallapadu, Guntur</div>
-                <div class="edu-meta">2020 – 2023 &nbsp;|&nbsp; <strong>Score: 76.0%</strong></div>
+                <div class="edu-meta">2020 – 2023 &nbsp;|&nbsp; <strong>Score: 75.29% (Distinction)</strong></div>
             </div>
         </div>
         <div>
             <div class="section-label">Achievements</div>
             <div class="ach-block">
                 <div class="ach-item">
-                    <strong>Global Rank 2,947</strong> — TCS CodeVita Season 11. Out of 4.4 lakh participants. Top 0.6% worldwide.
+                    <strong>Global Rank 2,947 (Top 0.6% Worldwide)</strong> — TCS CodeVita Season 11. Out of 4.4 lakh participants in competitive programming.
                 </div>
                 <div class="ach-item">
                     <strong>Special Mention, Avishkar Manthan</strong> — Ideathon at Malnad College of Engineering, Hassan, for technical innovation.
                 </div>
                 <div class="ach-item">
-                    <strong>Rising Star Intern Award</strong> — Ziegler Aerospace, Nov 2026. Recognized for contribution across 4 production repositories in 12 weeks.
+                    <strong>Rising Star Intern Award</strong> — Ziegler Aerospace, Nov 2026. Recognized for engineering ownership, microservice optimizations, and shipping 48+ production PRs.
                 </div>
             </div>
         </div>

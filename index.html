@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>KKEK | Android & Full-Stack Developer</title>
+    <title>KKEK | Software Engineer & Full-Stack Systems Developer</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet"/>
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
@@ -311,13 +311,13 @@
             <h1 class="font-display-lg text-display-lg text-on-surface tracking-tight leading-tight">
                 Building
                 <span class="text-primary-container relative inline-block mx-2">
-                    Android
+                    Scalable
                     <!-- Vector Scribble / Underline -->
                     <svg class="absolute -bottom-3 left-0 w-full h-4 text-primary" viewBox="0 0 100 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" preserveAspectRatio="none">
                         <path d="M0,15 Q20,0 40,15 T80,5 T100,15" />
                     </svg>
                 </span> 
-                <br/> &amp; Scalable <br/>
+                <br/> &amp; Distributed <br/>
                 <span class="text-secondary relative inline-block mt-2">
                     Full-Stack Systems
                     <!-- Squiggle -->
@@ -329,7 +329,7 @@
             </h1>
 
             <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed mt-4">
-                I'm a CS grad from VVIT who spent three months shipping real features at <strong class="text-on-surface">Ziegler Aerospace</strong> — fixing real bugs, cutting real load times, and learning how production systems actually behave under pressure. I build Android apps in <strong>Kotlin &amp; Jetpack Compose</strong>, and I care a lot about writing code that actually works.
+                I'm a CS grad from VVIT with hands-on enterprise experience shipping production features at <strong class="text-on-surface">Ziegler Aerospace</strong> — developing high-throughput backend pipelines across core microservices, cutting database round-trips by 99%, and optimizing query performance by 85%. Strong foundations in Java, DSA (TCS CodeVita Global Rank 2,947, Top 0.6% worldwide), and modern web architectures.
             </p>
 
             <div class="flex flex-wrap justify-center gap-md mt-sm">
@@ -369,7 +369,7 @@
                         <span class="badge-brutal bg-surface text-on-surface-variant font-label-md px-md py-xs">Hyderabad, India</span>
                     </div>
                     <h3 class="font-title-lg text-title-lg text-on-surface font-bold uppercase">Ziegler Aerospace</h3>
-                    <p class="font-body-md text-body-md text-on-surface-variant mt-xs">Internal Tools &amp; MRO Technology — sky-dice · ZA-InternalTool · ZA Backend · Upload-Service</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant mt-xs">Enterprise Aviation MRO &amp; Procurement Operations Platform — Core Microservices</p>
                 </div>
                 <!-- Rising Star Award Badge -->
                 <div class="flex-shrink-0 bg-black border-2 border-primary shadow-[4px_4px_0px_#60f99e] p-md flex flex-col items-center text-center min-w-[160px]">
@@ -395,8 +395,8 @@
                     <div class="font-label-md text-label-md text-on-surface-variant mt-xs uppercase">PRs Merged</div>
                 </div>
                 <div class="bg-surface-container border-2 border-secondary shadow-[2px_2px_0px_#adc6ff] p-md text-center">
-                    <div class="font-display-lg text-[28px] leading-none font-black text-secondary stat-counter" data-stat-target="4" data-stat-suffix="">4</div>
-                    <div class="font-label-md text-label-md text-on-surface-variant mt-xs uppercase">Prod Repos</div>
+                    <div class="font-display-lg text-[28px] leading-none font-black text-secondary stat-counter" data-stat-target="15" data-stat-suffix="%">15<span class="text-[16px]">%</span></div>
+                    <div class="font-label-md text-label-md text-on-surface-variant mt-xs uppercase">Duplicates Cleaned</div>
                 </div>
             </div>
 
@@ -410,7 +410,7 @@
                     </li>
                     <li class="flex gap-sm">
                         <span class="text-primary font-black flex-shrink-0 mt-0.5">▸</span>
-                        <span>Found the Upload Service was making ~2,000 individual DB queries per file. Rewrote it to batch them — down to ~20 queries for the same 1,000-row upload. Timeouts stopped happening.</span>
+                        <span>Found the bulk Excel ingestion microservice was making ~2,000 individual DB queries per file. Rewrote it to batch them — down to ~20 queries for the same 1,000-row upload (99% reduction). Timeouts stopped happening.</span>
                     </li>
                     <li class="flex gap-sm">
                         <span class="text-primary font-black flex-shrink-0 mt-0.5">▸</span>
@@ -470,7 +470,7 @@
                 </p>
                 <div class="flex flex-wrap items-center justify-between gap-3 mt-auto pt-md border-t border-surface-variant">
                     <div class="flex flex-wrap gap-2">
-                        <span class="badge-brutal text-primary bg-black font-label-md px-2.5 py-1 text-xs">Java 25</span>
+                        <span class="badge-brutal text-primary bg-black font-label-md px-2.5 py-1 text-xs">Java 21</span>
                         <span class="badge-brutal text-primary bg-black font-label-md px-2.5 py-1 text-xs">Spring Boot</span>
                         <span class="badge-brutal text-primary bg-black font-label-md px-2.5 py-1 text-xs">Redis Streams</span>
                         <span class="badge-brutal text-primary bg-black font-label-md px-2.5 py-1 text-xs">Lua</span>
@@ -857,7 +857,7 @@ import java.net.URI;
 
 public class InspectNotificationEngine {
     public static void main(String[] args) throws Exception {
-        System.out.println("Cluster: Spring Boot 4 + Redis 7 Streams");
+        System.out.println("Cluster: Spring Boot 3.4 + Redis 7 Streams");
         System.out.println("Benchmark: 3,000+ RPS sustained (<5ms p99)");
         System.out.println("Connecting to: https://github.com/kkek-041405/notification-engine");
         Desktop.getDesktop().browse(URI.create("${destination}"));
@@ -1262,7 +1262,7 @@ public class ExecuteCommand {
         const buildSteps = [
             { time: 2100, percent: 38, status: 'COMPILING JAVA SOURCE...', log: '> [javac] Compiling Portfolio.java (JVM 22.0.2 target)... <span class="text-primary font-bold">[OK]</span>' },
             { time: 2700, percent: 65, status: 'MOUNTING MODULES...', log: '> [runtime] Mounting Android SDK, Jetpack Compose, Express, MongoDB... <span class="text-primary font-bold">[OK]</span>' },
-            { time: 3300, percent: 88, status: 'LINKING REPOSITORIES...', log: '> [link] Ziegler Aerospace (48 PRs, 4 repos) verified... <span class="text-primary font-bold">[OK]</span>' },
+            { time: 3300, percent: 88, status: 'VERIFYING PRODUCTION PRS...', log: '> [audit] Ziegler Aerospace (48+ Merged PRs, Core Microservices) verified... <span class="text-primary font-bold">[OK]</span>' },
             { time: 3900, percent: 100, status: 'SYSTEM.OUT.PRINTLN()', log: '> <strong class="text-primary font-bold">System.out.println("200 OK — Launching KKEK.portfolio");</strong>' },
             { time: 4700, action: 'exit' }
         ];
