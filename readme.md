@@ -1,43 +1,38 @@
 # Konatham Komal Eshwara Kumar (KKEK)
 
-Computer Science and Engineering Graduate at VVIT and Technical Head of the IUCEE Student Chapter. My work focuses on scalable backend systems and modern full-stack architectures, with a proven track record of shipping production-ready applications and solving complex algorithmic challenges.
+**Full-Stack Software Engineer** — Hyderabad, India
 
-I advocate for a deterministic engineering approach: utilizing AI to drive complex decision-making processes while strictly relying on robust, hard-coded logic for system execution.
+Computer Science graduate and Software Engineer with hands-on enterprise experience at Ziegler Aerospace developing high-throughput backend pipelines across core production microservices with 48+ reviewed and merged production PRs. Recipient of the Rising Star Intern Award. Strong foundations in Java, Data Structures & Algorithms (TCS CodeVita Global Rank 2,947, Top 0.6% worldwide), scalable backend APIs (Spring Boot, Node.js), and modern web architectures (React, Next.js, TypeScript).
 
-## Technical Arsenal
+## Technical Skills Inventory
 
-* **Languages:** Java (21 LTS), TypeScript, JavaScript (ES6+), Python, SQL, C++
+* **Languages:** Java, TypeScript, JavaScript, Python, SQL, C++
+* **Core CS & Theory:** Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), DBMS, Operating Systems, Distributed Systems, Concurrency, Scalable Architecture
+* **Backend & Distributed:** Spring Boot, Node.js, Express.js, RESTful APIs, Redis, AWS S3, Docker, Microservices
+* **Frontend & Web:** React.js, Next.js, TypeScript, Tailwind CSS, React Query, HTML5, CSS3
+* **Databases & Caching:** PostgreSQL, MongoDB (Aggregation Pipelines, Compound Indexing), Redis, Firebase
+* **Developer Tools & DevOps:** Git, GitHub Actions (CI/CD), Postman, Linux, Docker, k6 Load Testing
 
-* **Frameworks & Libraries:** Spring Boot 3.4, React.js, Next.js, Node.js, Express.js, Tailwind CSS, Redis Streams, Docker
+## Professional Work Experience
 
-* **Core Competencies:** Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), DBMS, Operating Systems, Distributed Systems, System Architecture
+* **Ziegler Aerospace — Software Engineering Intern (Aug 2026 – Nov 2026, 12 Weeks):** Engineered full-stack vendor, inventory, and purchase order modules across core production microservices (48+ reviewed and merged production PRs) using TypeScript, React, Node.js, Express, and AWS S3. Cut bulk Excel ingestion database round-trips from 2,000 to 20 per batch (99% reduction), accelerated dashboard query performance by 85% (8.0s to 1.2s) via indexed MongoDB aggregation pipelines, eliminated 15% duplicate buyer records using domain-matching logic, and earned the **Rising Star Intern Award**.
 
-* **Tools & Platforms:** Redis, PostgreSQL, MongoDB, Docker, AWS S3, Git, GitHub Actions, Linux, Postman, k6
+## Featured Projects
 
-## Featured Work
+* **High-Throughput Distributed Notification Engine:** Fault-tolerant distributed notification pipeline handling 2,000+ requests/sec burst traffic with sub-5ms ingestion response latency (`202 Accepted`) using Spring Boot and Redis Streams (`XADD`). Features atomic sliding-window rate limiting via Redis Lua scripts (`ZSET`), distributed idempotency locks (`SETNX` with TTL), resilient consumer worker pools with Redis Consumer Groups and PEL, exponential backoff, DLQ routing, and k6 load-tested resilience sustaining p95 latency under 50ms.
+* **InnovaHack — Hackathon Management Platform:** Official registration portal for a 24-hour national hackathon built with Next.js, TypeScript, Tailwind CSS, and Firebase. Served 1,000+ participant registrations with zero downtime, unique invite-code team formation, asynchronous email confirmation pipelines, and a role-protected Admin Dashboard shortlisting 1,000+ applicants down to 300+ finalists (50+ competing teams).
+* **Personal Cloud Storage Platform:** Independent, zero-subscription personal file storage and asset management system built on Convex with client-side authentication, high-speed file chunk streaming, and secure cross-device access.
 
-* **Distributed Notification Engine:** Engineered a high-throughput, fault-tolerant notification delivery architecture in Java 21 (LTS) & Spring Boot 3.4 backed by Redis Streams. Sustains 2,000+ RPS burst traffic with sub-5ms ingestion latency (`202 Accepted`), featuring atomic sliding-window rate limiting via Redis Lua scripts, two-phase distributed idempotency locks, PEL consumer group delivery safety, and exponential backoff to a Dead Letter Queue (DLQ).
+## Leadership & Honors
 
-* **InnovaHack Platform:** Architected and deployed the official registration portal for a 24-hour national hackathon on Next.js, TypeScript, Tailwind, and Firebase. Handled 1,000+ participant registrations with zero downtime during peak traffic, dynamic team formation via unique invite codes, and a role-protected admin dashboard.
-
-* **Personal Cloud Storage:** Architected and deployed an independent, zero-subscription personal file storage and asset management system built on Convex, featuring client-side authentication and high-speed chunk streaming.
-
-## Leadership & Achievements
-
-* **Rising Star Intern Award:** Awarded by Ziegler Aerospace (Nov 2026) for engineering ownership, microservice performance optimizations (99% DB round-trip cut, 85% query latency drop), and shipping 48+ reviewed and merged production PRs.
-
-* **TCS CodeVita Season 11:** Secured a Global Rank of 2,947 out of 4.4 Lakh+ participants (Top 0.6% Worldwide), demonstrating elite-level proficiency in competitive problem-solving, graph theory, and dynamic programming.
-
-* **Technical Head, IUCEE Student Chapter:** Co-led a 30-member committee to execute a 24-hour national hackathon (InnovaHack). Directed technical infrastructure, scaling the event to over 1,000 applicants and 300+ finalists across 50+ teams; chapter won Best Student Chapter Award at IASF 2026.
-
-* **Avishkar Manthan:** Officially represented VVIT and earned a Special Mention in the Ideathon for technical excellence and innovative problem-solving at Malnad College of Engineering.
-
-
-
+* **Rising Star Intern Award:** Awarded by Ziegler Aerospace (Nov 2026) for engineering ownership, microservice performance optimization, and shipping 48+ production PRs.
+* **TCS CodeVita Season 11:** Global Rank 2,947 (Top 0.6% Worldwide) out of 4.4 lakh participants in competitive programming.
+* **Technical Head & Core Organizer, IUCEE Student Chapter (VVISC):** Co-led a 30-member committee to execute InnovaHack (1,000+ applicants to 300+ finalists), mentored junior developers, and helped the chapter win the Best Student Chapter Award at IASF 2026 (GITAM).
+* **Avishkar Manthan Ideathon:** Won Special Mention Award at Malnad College of Engineering (Hassan) for technical innovation and prototype implementation.
 
 ---
 
-* **Email:** komalkonatham@gmail.com
-
-
-* **Portfolio:** kkek.dev
+* **Email:** komaleshwarakumarkonatham@gmail.com
+* **Portfolio:** https://kkek.dev
+* **LinkedIn:** https://www.linkedin.com/in/kkek
+* **GitHub:** https://github.com/kkek-041405
