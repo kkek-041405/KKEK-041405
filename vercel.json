@@ -1,7 +1,13 @@
 {
   "cleanUrls": true,
+  "functions": {
+    "api/*.js": {
+      "supportsCancellation": true
+    }
+  },
   "rewrites": [
     { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/resume",  "destination": "/resume.html"  }
+    { "source": "/resume", "destination": "/resume.html" },
+    { "source": "/resume.pdf", "destination": "/api/resume" }
   ]
 }

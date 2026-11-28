@@ -336,6 +336,10 @@
                 <a class="inline-flex items-center justify-center badge-brutal bg-primary text-black font-label-md text-label-md px-xl py-md hover:-translate-y-1 hover:shadow-[4px_4px_0px_#43e188] transition-all" href="#projects">
                     VIEW PROJECTS
                 </a>
+                <a class="inline-flex items-center justify-center gap-2 badge-brutal bg-black text-primary font-label-md text-label-md px-xl py-md hover:-translate-y-1 hover:shadow-[4px_4px_0px_#60f99e] transition-all" href="/resume.pdf" download="Konatham_Komal_Eshwara_Kumar_CV.pdf" data-direct-download>
+                    <span class="material-symbols-outlined text-[18px]">download</span>
+                    DOWNLOAD PDF
+                </a>
                 <a class="inline-flex items-center justify-center badge-brutal bg-black text-on-surface font-label-md text-label-md px-xl py-md hover:-translate-y-1 hover:shadow-[4px_4px_0px_#e5e2e1] transition-all" href="https://github.com/kkek-041405" target="_blank">
                     GITHUB REPOS
                 </a>
@@ -749,6 +753,9 @@
         <a class="badge-brutal border-on-surface-variant bg-black text-on-surface font-label-md px-3 py-1 hover:border-primary hover:text-primary transition-colors flex items-center gap-2" href="/resume">
             <span class="material-symbols-outlined text-[16px]">description</span> RESUME
         </a>
+        <a class="badge-brutal border-primary bg-black text-primary font-label-md px-3 py-1 hover:bg-primary hover:text-black transition-colors flex items-center gap-2" href="/resume.pdf" download="Konatham_Komal_Eshwara_Kumar_CV.pdf" data-direct-download>
+            <span class="material-symbols-outlined text-[16px]">download</span> DOWNLOAD PDF
+        </a>
         <a class="badge-brutal border-on-surface-variant bg-black text-on-surface font-label-md px-3 py-1 hover:border-primary hover:text-primary transition-colors flex items-center gap-2" href="/privacy.html">
             <span class="material-symbols-outlined text-[16px]">policy</span> PRIVACY POLICY
         </a>
@@ -1097,8 +1104,8 @@ public class ExecuteCommand {
         const link = e.target.closest('a');
         if (link) {
             const href = link.getAttribute('href');
-            // If internal in-page anchor starting with #, allow default smooth scroll
-            if (!href || href.startsWith('#')) return;
+            // Allow in-page # anchors and direct file downloads without modal/redirect delay
+            if (!href || href.startsWith('#') || link.hasAttribute('download') || link.hasAttribute('data-direct-download')) return;
 
             e.preventDefault();
             e.stopPropagation();
