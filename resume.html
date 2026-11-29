@@ -483,7 +483,7 @@
     <!-- Header -->
     <div class="resume-header">
         <div class="resume-name">Konatham Komal <span>Eshwara Kumar</span></div>
-        <div class="resume-title">Full-Stack Software Engineer</div>
+        <div class="resume-title">Full-Stack &amp; Systems Software Engineer</div>
         <div class="contact-row">
             <a class="contact-pill" href="tel:+917671945929">+91 7671945929</a>
             <a class="contact-pill" href="mailto:komaleshwarakumarkonatham@gmail.com">komaleshwarakumarkonatham@gmail.com</a>
@@ -496,9 +496,9 @@
 
     <!-- Summary -->
     <div class="section">
-        <div class="section-label">Executive Summary</div>
+        <div class="section-label">Engineering Profile</div>
         <p class="summary-text">
-            Computer Science graduate and Software Engineer with <strong>hands-on enterprise experience at Ziegler Aerospace</strong> developing high-throughput backend pipelines across core production microservices with <strong>48+ reviewed and merged production PRs</strong>. Recipient of the <strong>Rising Star Intern Award</strong>. Strong foundations in Java, Data Structures &amp; Algorithms (TCS CodeVita Global Rank 2,947, Top 0.6% worldwide), scalable backend APIs (Spring Boot, Node.js), and modern web architectures (React, Next.js, TypeScript).
+            2026 CS graduate and full-stack builder who ships software to fix real bottlenecks. Delivered <strong>48+ reviewed and merged production PRs</strong> across core microservices in 12 weeks at <strong>Ziegler Aerospace</strong> (<strong>Rising Star Intern Award</strong>), built and ran the live registration portal for <strong>1,000+ hackathon applicants</strong> at zero downtime, and engineered a screenless hardware-key Android agent after a cracked phone display. Ranked <strong>Top 0.6% globally</strong> in TCS CodeVita (2,947 / 440,000+).
         </p>
     </div>
 
@@ -523,52 +523,69 @@
                 <span class="stat-chip s">15% duplicates cleaned</span>
             </div>
             <ul class="exp-bullets">
-                <li>Engineered full-stack vendor, inventory, and purchase order modules across production microservices, shipping <strong>48+ reviewed and merged production PRs</strong> using TypeScript, React, Node.js, Express, and AWS S3.</li>
-                <li>Optimized bulk Excel ingestion microservice by implementing chunked batch processing, reducing database round-trips from <strong>2,000 to 20 per batch (99% reduction)</strong> and resolving timeout failures across procurement operations.</li>
-                <li>Accelerated dashboard query performance by <strong>85% (from 8.0s to 1.2s)</strong> through indexed MongoDB aggregation pipelines and projection-before-grouping across large-scale buyer and RFQ datasets.</li>
-                <li>Implemented automated data deduplication algorithms for multi-source supplier spreadsheets using domain-matching logic, eliminating <strong>15% duplicate buyer records</strong> and preventing part-number collisions.</li>
-                <li>Integrated React Query caching, API debouncing for heavy search inputs, Express security headers (X-Frame-Options, CSP), and single-session enforcement, earning the <strong>Rising Star Intern Award</strong> for engineering ownership and code quality.</li>
+                <li><strong>Eliminated Excel ingestion timeouts:</strong> Re-architected the bulk upload microservice with chunked batch processing, cutting database round-trips 99% (<strong>~2,000 to ~20 per batch</strong>).</li>
+                <li><strong>Slashed buyer &amp; RFQ dashboard latency 85%:</strong> Dropped query times from <strong>~8.0s to ~1.2s</strong> via compound-indexed MongoDB aggregation pipelines and projection-before-grouping.</li>
+                <li><strong>Stopped part-number collisions:</strong> Built automated domain-matching deduplication across multi-source supplier spreadsheets, removing <strong>~15% duplicate buyer records</strong>.</li>
+                <li><strong>Shipped 48+ production PRs:</strong> Owned end-to-end vendor, inventory, and purchase-order modules across microservices using TypeScript, React, Node.js, Express, and AWS S3.</li>
+                <li><strong>Hardened client &amp; API reliability:</strong> Integrated React Query caching, API debouncing, Express security headers (X-Frame-Options, CSP), and single-session guards, earning the <strong>Rising Star Intern Award</strong>.</li>
             </ul>
         </div>
     </div>
 
     <!-- Projects -->
     <div class="section">
-        <div class="section-label">Projects</div>
+        <div class="section-label">Engineering Builds &amp; Technical Depth</div>
 
         <div class="proj-block">
             <div class="proj-header">
-                <div class="proj-name">High-Throughput Distributed Notification Engine &nbsp;<a href="https://github.com/kkek-041405/notification-engine" target="_blank" style="color:var(--primary); font-size:11px; text-decoration:underline;">[GitHub ↗]</a></div>
-                <div class="proj-stack">Java · Spring Boot · Redis Streams · Docker · k6 · 2,000+ RPS · Sub-5ms Ingestion</div>
+                <div class="proj-name">ZenControl — Screenless Phone &amp; Headless Android Agent &nbsp;<a href="https://github.com/kkek-041405/ZenControl" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-size:11px; text-decoration:underline;">[GitHub ↗]</a></div>
+                <div class="proj-stack">Kotlin · Jetpack Compose · AccessibilityService · TelecomManager · Spotify SDK · Firebase</div>
             </div>
-            <ul class="proj-bullets">
-                <li>Engineered a fault-tolerant distributed notification pipeline handling <strong>2,000+ requests/sec burst traffic</strong> with sub-5ms ingestion response latency (202 Accepted) using Spring Boot and Redis Streams (XADD).</li>
-                <li>Implemented atomic sliding-window rate limiting via Redis Lua scripts (ZSET) and distributed idempotency locks (SETNX with TTL), eliminating TOCTOU race conditions and duplicate message dispatches during network retries.</li>
-                <li>Built resilient consumer worker pools with Redis Consumer Groups and Pending Entries List (PEL), integrating exponential backoff retry algorithms and automated Dead-Letter Queue (DLQ) routing for poison-pill recovery.</li>
-                <li>Validated system resilience and zero message loss under extreme concurrency using k6 load testing suites, sustaining <strong>p95 latency under 50ms</strong>.</li>
+            <ul class="exp-bullets" style="margin-top:4px;">
+                <li><strong>Built out of necessity after a broken screen:</strong> Engineered a hardware-button phone interface via <code>VolumeKeyListener</code>, <code>TelecomManager</code> default dialer handling, Spotify App Remote control, and spoken 2FA/notification readout (<code>NotificationListenerService</code> + <code>TTS</code>)—used daily even after saving for repair.</li>
+                <li><strong>Modular <code>AiTool</code> agent architecture:</strong> Exposed screen scraping and gesture injection over Firebase Realtime DB for remote command execution.</li>
             </ul>
         </div>
 
         <div class="proj-block">
             <div class="proj-header">
-                <div class="proj-name">InnovaHack — Hackathon Management Platform &nbsp;<a href="https://kkek.dev" target="_blank" style="color:var(--secondary); font-size:11px; text-decoration:underline;">[Live Platform ↗]</a></div>
-                <div class="proj-stack">Next.js · TypeScript · Tailwind · Firebase · 1,000+ Users</div>
+                <div class="proj-name">InnovaHack — 24-Hr National Hackathon Portal &amp; Ops &nbsp;<a href="https://github.com/kkek-041405/innovahack2025" target="_blank" rel="noopener noreferrer" style="color:var(--secondary); font-size:11px; text-decoration:underline;">[GitHub ↗]</a></div>
+                <div class="proj-stack">Next.js 14 · TypeScript · Tailwind · Firebase · 1,000+ Applicants · 0 Downtime</div>
             </div>
             <ul class="proj-bullets">
-                <li>Architected and deployed the official registration portal for a 24-hour national hackathon, reliably serving <strong>1,000+ participant registrations</strong> with zero downtime during peak traffic.</li>
-                <li>Engineered dynamic team-formation workflows using unique invite codes, automated asynchronous email confirmation pipelines, and transactional database constraints in Firebase to prevent duplicate entries.</li>
-                <li>Built a role-protected Admin Dashboard to monitor live registration analytics, track team rosters, and manage candidate shortlisting from 1,000+ applicants down to <strong>300+ finalists (50+ competing teams)</strong>.</li>
+                <li>Built and operated the live registration stack as Technical Head (1 of 6 Core Organizers, VVISC) for <strong>1,000+ applicants</strong> and <strong>50+ teams</strong> with zero downtime.</li>
+                <li>Shipped <code>/join?token=...</code> invite-code team formation, transactional Firestore duplicate prevention, async email confirmations, and a role-protected Admin Dashboard shortlisting 1,000+ applicants down to <strong>300+ finalists</strong>.</li>
             </ul>
         </div>
 
         <div class="proj-block">
             <div class="proj-header">
-                <div class="proj-name">Personal Cloud Storage Platform &nbsp;<a href="https://kkek.dev" target="_blank" style="color:var(--primary); font-size:11px; text-decoration:underline;">[Production Web App ↗]</a></div>
-                <div class="proj-stack">Java · Full-Stack · Convex · Cloud Storage Architecture</div>
+                <div class="proj-name">Personal Cloud Vault &amp; Friend Upload Links</div>
+                <div class="proj-stack">Convex · Oracle Cloud (200GB) · Java · Chunked Streaming</div>
             </div>
             <ul class="proj-bullets">
-                <li>Architected and deployed an independent, zero-subscription personal file storage and asset management system built on Convex.</li>
-                <li>Implemented client-side authentication, high-speed file chunk streaming, and secure cross-device access without third-party vendor storage limits.</li>
+                <li>Eliminated third-party MFA login walls on shared/lab computers by pairing <strong>Oracle Cloud 200GB storage</strong> with Convex metadata and lightweight page-level access control.</li>
+                <li>Built chunked file streaming, friend share links, and <strong>one-off upload links</strong> so peers can send files directly into the vault without creating accounts.</li>
+            </ul>
+        </div>
+
+        <div class="proj-block">
+            <div class="proj-header">
+                <div class="proj-name">Autonomous Job Application Agent &nbsp;<a href="https://github.com/kkek-041405/job-application-agent" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-size:11px; text-decoration:underline;">[GitHub ↗]</a></div>
+                <div class="proj-stack">Python · Typst · Playwright · MongoDB · MCP · Pytest</div>
+            </div>
+            <ul class="proj-bullets">
+                <li>Automated JD scoring, anti-hallucination 1-page Typst resume compilation, isolated staging, and browser portal filling with human review gates and Gmail/Google Sheets sync.</li>
+            </ul>
+        </div>
+
+        <div class="proj-block">
+            <div class="proj-header">
+                <div class="proj-name">High-Throughput Distributed Notification Engine &nbsp;<a href="https://github.com/kkek-041405/notification-engine" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-size:11px; text-decoration:underline;">[GitHub ↗]</a></div>
+                <div class="proj-stack">Java 21 · Spring Boot 3.4 · Redis Streams · Lua · Docker · k6 · 2,000+ RPS</div>
+            </div>
+            <ul class="proj-bullets">
+                <li>Systems exploration decoupling HTTP <code>202 Accepted</code> ingestion (&lt;5ms) via Redis Streams (<code>XADD</code>), atomic Lua sliding-window rate limits (<code>ZSET</code>), <code>SETNX</code> idempotency locks, and PEL + DLQ recovery (sustained <strong>p95 &lt; 50ms</strong> under 2,000+ RPS k6 burst load).</li>
             </ul>
         </div>
     </div>
@@ -580,68 +597,68 @@
             <div class="skill-group">
                 <div class="skill-category">Languages</div>
                 <div class="skill-tags">
-                    <span class="tag p">Java</span>
                     <span class="tag s">TypeScript</span>
                     <span class="tag s">JavaScript</span>
+                    <span class="tag p">Java 21</span>
+                    <span class="tag p">Kotlin</span>
                     <span class="tag">Python</span>
                     <span class="tag">SQL</span>
                     <span class="tag">C++</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Backend &amp; Distributed</div>
+                <div class="skill-category">Backend &amp; Systems</div>
                 <div class="skill-tags">
-                    <span class="tag p">Spring Boot</span>
                     <span class="tag s">Node.js</span>
                     <span class="tag s">Express.js</span>
-                    <span class="tag">RESTful APIs</span>
-                    <span class="tag p">Redis</span>
+                    <span class="tag p">Spring Boot 3.4</span>
+                    <span class="tag">REST APIs</span>
+                    <span class="tag">WebSockets</span>
                     <span class="tag">AWS S3</span>
-                    <span class="tag">Docker</span>
-                    <span class="tag">Microservices</span>
+                    <span class="tag">Oracle Cloud</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Frontend &amp; Web</div>
+                <div class="skill-category">Frontend &amp; Mobile</div>
                 <div class="skill-tags">
-                    <span class="tag s">React.js</span>
                     <span class="tag s">Next.js</span>
-                    <span class="tag s">TypeScript</span>
-                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag s">React.js</span>
                     <span class="tag">React Query</span>
-                    <span class="tag">HTML5 / CSS3</span>
+                    <span class="tag">Tailwind CSS</span>
+                    <span class="tag p">Jetpack Compose</span>
+                    <span class="tag">Android SDK</span>
                 </div>
             </div>
             <div class="skill-group">
                 <div class="skill-category">Databases &amp; Caching</div>
                 <div class="skill-tags">
+                    <span class="tag">MongoDB (Aggregations)</span>
+                    <span class="tag p">Redis (Streams / Lua)</span>
                     <span class="tag p">PostgreSQL</span>
-                    <span class="tag">MongoDB (Aggregation Pipelines, Compound Indexing)</span>
-                    <span class="tag">Redis</span>
+                    <span class="tag">Convex</span>
                     <span class="tag">Firebase</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Core CS &amp; Theory</div>
+                <div class="skill-category">Core CS &amp; Architecture</div>
                 <div class="skill-tags">
                     <span class="tag t">DSA</span>
-                    <span class="tag t">OOP</span>
-                    <span class="tag t">DBMS</span>
-                    <span class="tag t">OS</span>
+                    <span class="tag t">System Design</span>
+                    <span class="tag t">DBMS &amp; OS</span>
                     <span class="tag">Distributed Systems</span>
                     <span class="tag">Concurrency</span>
-                    <span class="tag">Scalable Architecture</span>
+                    <span class="tag">Agentic Tool-Use / MCP</span>
                 </div>
             </div>
             <div class="skill-group">
-                <div class="skill-category">Developer Tools &amp; DevOps</div>
+                <div class="skill-category">Shipping &amp; DevOps</div>
                 <div class="skill-tags">
+                    <span class="tag">Docker</span>
                     <span class="tag">Git</span>
                     <span class="tag">GitHub Actions (CI/CD)</span>
-                    <span class="tag">Postman</span>
-                    <span class="tag">Linux</span>
-                    <span class="tag">Docker</span>
+                    <span class="tag">Playwright</span>
                     <span class="tag">k6 Load Testing</span>
+                    <span class="tag">Typst · Linux</span>
                 </div>
             </div>
         </div>
@@ -687,7 +704,7 @@
             <div class="section-label">Honors, Awards &amp; Competitive Programming</div>
             <div class="ach-block">
                 <div class="ach-item">
-                    <strong>TCS CodeVita Season 11</strong> — Achieved Global Rank 2,947 (Top 0.6% Worldwide) out of 4.4 lakh participants in competitive programming, demonstrating algorithmic problem solving, graph theory, and dynamic programming.
+                    <strong>TCS CodeVita Season 11</strong> — Achieved Global Rank 2,947 (Top 0.6% Worldwide) out of 440,000+ participants in competitive programming, demonstrating algorithmic problem solving, graph theory, and dynamic programming.
                 </div>
                 <div class="ach-item">
                     <strong>Rising Star Intern Award</strong> — Ziegler Aerospace (Nov 2026) for engineering ownership, microservice performance optimization, and shipping 48+ production PRs.
